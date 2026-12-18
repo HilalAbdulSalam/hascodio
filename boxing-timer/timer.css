@@ -1,0 +1,62 @@
+*{box-sizing:border-box}
+:root{--blue:#21e8f2;--line:#263240;--text:#becbd7;color-scheme:dark}
+body{margin:0;background:#070b14;color:#f5f9ff;font:17px/1.6 Arial,Helvetica,sans-serif}
+.wrap{width:min(1110px,90%);margin:auto}
+a{color:inherit;text-decoration:none}
+a:hover,.account a,.legal a{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid #ffb349;outline-offset:4px}
+header,footer{border-bottom:1px solid var(--line)}
+nav,.brand,footer .wrap,.buttons,.choices{display:flex;align-items:center;gap:clamp(18px,3vw,44px)}
+nav{min-height:80px;font-size:15px}
+.brand{margin-right:auto;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.6px}
+.brand img{border-radius:11px}
+.support,.kicker,article b{color:var(--blue)}
+.hero{background:linear-gradient(90deg,#070b14 14%,#070b14bd 42%,#070b1405 76%),linear-gradient(0deg,#070b14,transparent 23%),url(gym.jpg) right 42% / 73% auto no-repeat}
+.hero .wrap{padding-block:clamp(64px,7vw,106px)}
+.kicker,article b{font:700 13px/1.5 Arial;letter-spacing:.15em;text-transform:uppercase;margin:0}
+.kicker a{text-decoration:underline;text-underline-offset:4px}
+h1,h2{margin:0;letter-spacing:-.045em;line-height:1.08}
+.hero h1{font:1000 clamp(88px,10vw,150px)/.85 Arial,sans-serif;text-transform:uppercase;letter-spacing:-.07em;margin:27px 0}
+em{color:var(--blue);font-style:normal}
+p{color:var(--text);margin:14px 0 0}
+.intro{max-width:450px;font-size:clamp(18px,1.6vw,21px)}
+.cta,button{cursor:pointer;border-radius:9px;padding:13px 25px;font:bold 16px Arial;border:none;background:var(--blue);color:#06121b}
+.cta{display:inline-flex;align-items:center;gap:35px;margin-top:30px}
+.cta span{font-size:24px}
+.cta:hover,#start:hover{background:white;color:#070b14;text-decoration:none}
+#round{background:#101826;border-block:1px solid var(--line)}
+.demo{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:8%;padding-block:55px}
+.demo p{max-width:350px}
+.demo h2,.legal h1{font-size:clamp(38px,5vw,68px)}
+.clock{text-align:center;max-width:420px;width:100%;justify-self:center}
+.choices,.buttons{gap:8px}
+button{flex:1}
+.choices button,#reset{background:#1e2b3d;color:white}
+.choices button{font-size:15px;padding:10px}
+.choices button[aria-pressed=true]{color:var(--blue);box-shadow:inset 0 0 0 1px currentColor}
+button:disabled{opacity:.65;cursor:default}
+#time{font:bold clamp(70px,8vw,105px)/1.22 Arial;font-variant-numeric:tabular-nums;letter-spacing:-.055em}
+.track{background:#344256;margin:0 0 24px}
+#progress{height:4px;transform-origin:left;background:var(--blue)}
+.sr{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+.details,.legal{padding-block:clamp(52px,7vw,100px)}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin:34px 0 64px}
+article,.account,.legal section,footer{border-top:1px solid var(--line);padding-top:26px}
+article b{color:#a49afe;font-size:12px}
+h2{font-size:30px}
+article h2{margin-top:12px}
+.account p{max-width:730px;margin-bottom:16px}
+footer{padding-bottom:32px}
+footer .wrap{flex-wrap:wrap;font-size:15px}
+footer a:first-child{margin-right:auto;font-weight:bold}
+.legal{max-width:760px}
+.legal h1{margin:14px 0 24px}
+.legal section{margin-top:32px}
+.legal h2{font-size:25px}
+.legal ul{color:var(--text);padding-left:22px}
+@media(max-width:750px){
+nav{min-height:64px;gap:14px;font-size:14px}.brand{font-size:17px;gap:6px}.brand img{width:32px;height:32px}.support{display:none}
+.hero{background:linear-gradient(0deg,#070b14 17%,transparent 75%),linear-gradient(90deg,#070b14da,transparent),url(gym.jpg) 68% 35% /cover}
+.hero h1{font-size:clamp(63px,16vw,98px);margin:35px 0 95px}.hero .wrap{padding-block:48px}.intro{font-size:17px;color:white}.kicker{font-size:11px}
+.demo,.features{grid-template-columns:1fr;gap:30px}.demo{padding-block:40px}.features{margin-bottom:38px}
+footer .wrap{gap:18px}.legal h2{font-size:23px}}
