@@ -15,6 +15,8 @@
     .policy h2 { font-size: 1.35rem; letter-spacing: -0.02em; margin-bottom: 0.6rem; }
     .policy section { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
     .policy p, .policy li { color: var(--muted); }
+    .policy p + p { margin-top: .85rem; }
+    .policy section { scroll-margin-top: 5rem; }
     .policy li + li { margin-top: 0.5rem; }
     .policy a { color: var(--ink); text-decoration: underline; overflow-wrap: anywhere; }
   </style>
@@ -29,39 +31,86 @@
   </header>
   <main id="main" class="container policy">
     <h1>Boxing Timer Privacy Policy</h1>
-    <p>Effective <time datetime="2026-12-02">2 December 2026</time></p>
-    <p>Hascodio operates Boxing Timer. This policy explains how we handle your information when you use the app.</p>
+    <p>Updated <time datetime="2026-12-23">23 December 2026</time></p>
+    <p>Hascodio operates Boxing Timer and is responsible for how the app uses your personal information. You can contact us at <a href="mailto:hilal.salam@hascodio.com">hilal.salam@hascodio.com</a>. Features vary by platform, app version and purchase.</p>
+    <p>You can use the timer as a guest. Signing in does not automatically put you on the leaderboard. To remove your account, see <a href="#deletion">Delete your account</a>.</p>
 
     <section aria-labelledby="information">
-      <h2 id="information">Information we use</h2>
-      <ul>
-        <li><strong>Accounts.</strong> If you register or sign in, Google Firebase Authentication processes your email address, sign-in credentials and account ID. Google Sign-In may also provide your display name. We use this information to manage access to your account.</li>
-        <li><strong>Settings and saved modes.</strong> The app saves timer, sound and drill preferences on your device. Guest modes stay on your device. If you sign in, we store your saved modes and account feature access in Google Cloud Firestore so you can access them when you sign in on another device.</li>
-        <li><strong>Technical information.</strong> Firebase may process information such as your IP address, app and device details, and diagnostics to operate and secure sign-in and cloud storage.</li>
-        <li><strong>Support.</strong> If you email us, we use your email address and the details you choose to share to respond and handle your request.</li>
-      </ul>
+      <h2 id="information">Accounts and device sessions</h2>
+      <p>When you create an account or sign in, Google Firebase Authentication processes your account ID, email address and sign-in information. If you use Google or Apple sign-in where available, the provider may supply a name, email address or relay address and a provider identifier. We use these details to identify your account, help you sign in and restore access. Your account email is not a leaderboard field.</p>
+      <p>To limit an account to one active device, the app stores a randomly generated installation identifier and sign-in time in Firebase. A newer sign-in replaces the previous session. An offline device may keep showing saved information until it reconnects. Signing out does not delete your account.</p>
+    </section>
+
+    <section aria-labelledby="workouts">
+      <h2 id="workouts">Workouts, settings and cloud sync</h2>
+      <p>Your device stores timer settings, saved modes, sound and drill preferences, and workout history. This can include workout dates, activity types, work and rest time, rounds, cycles and performance statistics. We use these records to show your history, progress and trends.</p>
+      <p>Guest and free workout history and saved modes are stored locally. When you sign in with Premium, the app can automatically sync saved modes and daily workout totals grouped by month to Google Cloud Firestore, including eligible records already on your device. This lets you restore them on another device. Joining the leaderboard sends separate activity data even on a free account.</p>
+      <p>You can clear workout history in Settings. Cloud changes require a connection. Clearing history does not automatically withdraw you from rankings or erase career totals.</p>
+    </section>
+
+    <section aria-labelledby="profiles">
+      <h2 id="profiles">Profiles and the global leaderboard</h2>
+      <p>When you save a profile, we store your display name, visibility choice and any photo, club or biography you provide in Firestore. A private profile is still stored so you can use it across devices. In versions with profile guidelines, we record the agreement version, acceptance time and corresponding profile version when you agree and save.</p>
+      <p>Joining the leaderboard is optional. We process session identifiers, activity type, finish time, active duration and rounds to calculate XP, training days, active minutes, rankings and career totals. Eligible offline activities can sync later. Private participants count toward rankings without appearing by name to other users.</p>
+      <p>If you join and turn on <strong>Public profile</strong>, other signed-in users can see your display name, photo, club, bio, rank, XP, training days and active minutes. Use a nickname if you prefer. Leave out contact details, addresses, school names and training schedules. Only use images and information you have permission to share.</p>
+      <p>You can edit your profile, switch it to private or leave the ranking from Profile. Leaving retains your career totals. Other devices may show previously downloaded names, photos and scores until refresh. If a refresh fails, the app may display a saved ranking for up to 24 hours from download. Copies made by other people, such as screenshots, are outside our control.</p>
+    </section>
+
+    <section aria-labelledby="reports">
+      <h2 id="reports">Reporting a profile</h2>
+      <p>Where available, select <strong>Report profile</strong> on another athlete’s profile. We store the reporting and reported account IDs, reported profile version, reason, optional details, submission time and review status in Firestore. We also keep a daily submission count to limit abuse. Please include only information needed to review the issue.</p>
+      <p>Hascodio uses reports to investigate complaints and take action where appropriate. Reports are private and the app does not show your identity to the reported user. You can also contact <a href="mailto:hilal.salam@hascodio.com">hilal.salam@hascodio.com</a> about a profile, copyright concern or safety issue.</p>
     </section>
 
     <section aria-labelledby="camera">
       <h2 id="camera">Camera and Glove Mode</h2>
       <p>Glove Mode is optional. When enabled, it uses the camera to detect when the lens is covered so the timer can pause or resume. The app analyzes camera frames on your device and does not save or upload them. Glove Mode does not use the microphone. You can turn the feature off in the app or revoke camera access in your device settings.</p>
+      <p>If you choose a photo or use the camera for a workout share card, the app prepares the card on your device. Review the name, image and workout details before sharing. The recipient or service you choose receives the shared content and may retain it under its own policies.</p>
+    </section>
+
+    <section aria-labelledby="purchases">
+      <h2 id="purchases">Purchases</h2>
+      <p>The store handles payment. To verify upgrades, restore features and process refunds or reversals, we use account and product identifiers, purchase tokens or receipts, and entitlement status. For Google Play we store a purchase token hash linked to the account and purchased benefits. The app may keep a local licence for offline access. Hascodio does not receive your full payment card number from the store.</p>
     </section>
 
     <section aria-labelledby="ads">
-      <h2 id="ads">Advertising</h2>
-      <p>In versions where ads are enabled, Boxing Timer uses Google AdMob to show banner and full-screen ads. Full-screen ads may appear after you save a custom timer mode or close a drill or its settings. Google may process your IP address, approximate location derived from it, device identifiers such as the Android advertising ID, interactions and diagnostics to deliver and measure ads and help prevent fraud. Where available, use <strong>About → Ad privacy options</strong> to manage your choices. You can also manage your advertising ID in Android settings.</p>
+      <h2 id="ads">Advertising and choices</h2>
+      <p>Where advertising is enabled, Google AdMob can show banner and full-screen ads, including to guests. Google may process your IP address, approximate location derived from it, device and advertising identifiers, ad interactions and diagnostics to deliver and measure ads and prevent fraud. Ads may be personalized depending on your choices and applicable requirements.</p>
+      <p>Where available, use <strong>About → Ad privacy options</strong> to review or change consent. You can also manage advertising or tracking permissions in device settings. Premium alone does not remove ads. Remove Ads and the bundle that includes it disable ads.</p>
       <p>See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
     </section>
 
+    <section aria-labelledby="children">
+      <h2 id="children">Children’s privacy</h2>
+      <p>If local law requires parental permission, do not create an account or share personal information unless your parent or guardian has provided the required consent. We recommend using guest mode and keeping minors’ names, photos, clubs and routines off public profiles. Guest mode can still involve advertising and technical data.</p>
+      <p>If you are a parent or guardian concerned about a child’s account, image or personal information, contact <a href="mailto:hilal.salam@hascodio.com">hilal.salam@hascodio.com</a> so we can investigate and arrange appropriate removal. Please do not send sensitive images or passwords.</p>
+    </section>
+
     <section aria-labelledby="security">
-      <h2 id="security">Storage, security and retention</h2>
-      <p>Firebase protects data in transit using HTTPS. We keep account information and synced modes while your account is active, unless you delete a saved mode or request account deletion. We keep support correspondence as needed to handle your request. We may retain limited information when necessary for security, fraud prevention or legal obligations.</p>
+      <h2 id="security">Service providers, transfers and security</h2>
+      <p>We use Google Firebase for authentication, cloud storage and server processing. Providers may process IP addresses, device and app information, logs and diagnostics to operate and protect these services. Google and Apple also process information when you use their stores or sign-in services. We may disclose information when legally required or to address fraud or safety concerns.</p>
+      <p>Information may be processed outside your country, including in India and the United States. Our ranking and account functions run in India. Firebase Authentication processes data in the United States. See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security information</a>. Contact us about applicable transfer safeguards.</p>
+      <p>We use encrypted connections, account authentication and access controls to protect cloud data. Keep your device and sign-in credentials secure.</p>
+    </section>
+
+    <section aria-labelledby="retention">
+      <h2 id="retention">How long we keep information</h2>
+      <p>Account data, profiles, synced modes and workout totals generally remain until you replace or remove them or delete your account. Losing Premium access does not by itself erase cloud data. Reports can remain on file after review and are removed by account deletion when either linked account is deleted. The current session record is replaced at the next accepted sign-in or removed with the account.</p>
+      <p>Local records and caches may remain on individual devices until overwritten or cleared. We retain support messages as needed to handle requests. Temporary deletion safeguards, security logs, backups and records needed for fraud prevention or legal obligations may remain for limited periods after deletion. Stores maintain their own transaction records.</p>
     </section>
 
     <section aria-labelledby="deletion">
-      <h2 id="deletion">Account deletion and privacy requests</h2>
-      <p>To request deletion of your Boxing Timer account and associated cloud data, <a href="mailto:hilal.salam@hascodio.com?subject=Boxing%20Timer%20account%20deletion">email Hascodio with the subject “Boxing Timer account deletion.”</a> Use the email address linked to your account if possible. We may ask you to verify ownership before processing the request. Please do not send your password.</p>
-      <p>You can remove locally stored guest data by clearing Boxing Timer’s app storage in Android settings. For other privacy questions or requests, email <a href="mailto:hilal.salam@hascodio.com">hilal.salam@hascodio.com</a>.</p>
+      <h2 id="deletion">Delete your account</h2>
+      <p><strong>In Boxing Timer</strong>, open Profile, scroll to <strong>Delete account</strong>, verify your identity if prompted and confirm. This permanently deletes your sign-in account and associated app data, including your cloud profile, synced workout history, saved modes, rankings and account-linked upgrade records. It does not automatically issue a refund.</p>
+      <p><strong>Without the app</strong>, email <a href="mailto:hilal.salam@hascodio.com?subject=Boxing%20Timer%20account%20deletion">hilal.salam@hascodio.com</a> with the subject “Boxing Timer account deletion”. Use your account email if possible. We may ask you to verify ownership before processing your request. Never send your password.</p>
+      <p>Uninstalling the app does not delete your cloud account. To remove guest data or remaining local copies, clear app storage on Android or delete the app on iOS. Repeat on any other devices you used.</p>
+    </section>
+
+    <section aria-labelledby="rights">
+      <h2 id="rights">Your choices and privacy rights</h2>
+      <p>Where a legal basis is required, we rely on providing the services you request, legitimate interests such as protecting accounts and investigating abuse, compliance with legal obligations, and consent where required. You can withdraw consent through the relevant settings or by contacting us. Withdrawal does not affect earlier lawful processing.</p>
+      <p>Depending on where you live, you may request access, correction, deletion, restriction or a portable copy of your information, object to certain uses or complain to your local data protection authority. Email <a href="mailto:hilal.salam@hascodio.com">hilal.salam@hascodio.com</a> with your request. We may need to verify your identity.</p>
+      <p>We will update the date above when this policy changes.</p>
     </section>
   </main>
 </body>
